@@ -1,4 +1,4 @@
-## Installing Arabic AO-keyboard on Ubuntu/Pop!_OS.
+## Instruction for installing Arabic AO-keyboard on Ubuntu/Pop!_OS.
 
 ```bash
 
